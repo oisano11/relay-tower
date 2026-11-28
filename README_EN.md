@@ -311,6 +311,16 @@ async function main() {
 main();
 ```
 
+### 📚 Extended Client Setup & Troubleshooting Guides
+
+For full client setup walkthroughs and HTTP error diagnostics, see:
+- [Claude Code CLI (`ANTHROPIC_BASE_URL` & `settings.json`) Guide](https://oplaude.com/docs/claude-code.html)
+- [OpenAI Codex CLI (`config.toml` + Responses API) Guide](https://oplaude.com/docs/codex.html)
+- [Cursor Custom Base URL & Verify Troubleshooting](https://oplaude.com/docs/cursor.html)
+- [CC Switch Desktop One-Click Import Guide](https://oplaude.com/docs/cc-switch.html)
+- [Gemini Native `/v1beta` Image Generation API Examples](https://oplaude.com/docs/gemini-image.html)
+- [API Error Codes Troubleshooting (401 / 403 / 429 / 502)](https://oplaude.com/docs/error-codes.html)
+
 ---
 
 ## ✈️ Telegram Bot Setup & Commands

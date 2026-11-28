@@ -322,6 +322,16 @@ curl http://localhost:3300/v1/chat/completions \
   }'
 ```
 
+### 📚 延伸客户端配置与排错参考
+
+若需要更完整的客户端接入配置或常见报错排查指南，可参考以下文档：
+- [Claude Code CLI 环境变量与 settings.json 配置](https://oplaude.com/docs/claude-code.html)
+- [OpenAI Codex CLI (`config.toml` + Responses API) 配置](https://oplaude.com/docs/codex.html)
+- [Cursor 自定义 Base URL 与 Verify 排错](https://oplaude.com/docs/cursor.html)
+- [CC Switch 桌面端一键导入指南](https://oplaude.com/docs/cc-switch.html)
+- [Gemini 原生 `/v1beta` 生图接口调用示例](https://oplaude.com/docs/gemini-image.html)
+- [401 / 403 / 429 / 502 常见 API 错误码排查手册](https://oplaude.com/docs/error-codes.html)
+
 ---
 
 ## ✈️ Telegram 机器人配置与使用说明
